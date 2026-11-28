@@ -1,4 +1,9 @@
-.pytest_cache/
-__pycache__/
 *.pyc
+.env
+.env.*
+.pytest_cache/
+.venv/
+__pycache__/
+dist/*.tmp
+node_modules/
 prices.json
